@@ -231,7 +231,7 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
 // Version checking functions
 async function checkForUpdate() {
     try {
-        const response = await fetch('https://api.github.com/repos/Max-Eee/NeoPass/releases/latest');
+        const response = await fetch('https://api.github.com/repos/PriyanshuKr-2027/NeoShield-V2/releases/latest');
         const data = await response.json();
         const latestVersion = data.tag_name.replace('v', '');
         const currentVersion = chrome.runtime.getManifest().version;
@@ -431,7 +431,7 @@ function showUpdateToast(tabId, message, latestVersion) {
                                 return link;
                             };
 
-                            const downloadLink = createLink('⭳ Download Latest', 'https://github.com/Max-Eee/NeoPass/archive/refs/heads/main.zip');
+                            const downloadLink = createLink('⭳ Download Latest', 'https://github.com/PriyanshuKr-2027/NeoShield-V2/archive/refs/heads/main.zip');
                             const websiteLink = createLink('Website', 'https://freeneopass.vercel.app');
 
                             // Add hover effects
@@ -452,7 +452,7 @@ function showUpdateToast(tabId, message, latestVersion) {
                             // Click handlers
                             gradientContainer.onclick = (e) => {
                                 if (e.target === gradientContainer || e.target === toast || e.target === messageDiv) {
-                                    window.open('https://github.com/Max-Eee/NeoPass/releases/latest');
+                                    window.open('https://github.com/PriyanshuKr-2027/NeoShield-V2/releases/latest');
                                 }
                             };
 

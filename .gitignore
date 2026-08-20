@@ -1,0 +1,4 @@
+# Local configuration containing private API keys (never pushed to GitHub)
+config.local.js
+*.local.js
+.env

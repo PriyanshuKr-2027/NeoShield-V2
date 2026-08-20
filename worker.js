@@ -1,3 +1,14 @@
+// Safely load local configuration (e.g. default Groq API key) without exposing it to Git
+let LOCAL_GROQ_KEY = "";
+try {
+    importScripts('config.local.js');
+    if (typeof DEFAULT_GROQ_KEY !== 'undefined') {
+        LOCAL_GROQ_KEY = DEFAULT_GROQ_KEY;
+    }
+} catch (e) {
+    // config.local.js is optional and ignored by git
+}
+
 // Track shortcut execution state to prevent multiple requests when held down
 const shortcutStates = {
   'search': false,
@@ -1488,7 +1499,7 @@ async function getCustomAPIConfig() {
                 useCustomAPI: true,
                 aiProvider: provider,
                 customEndpoint: result.customEndpoint || '',
-                apiKey: result.customAPIKey || '',
+                apiKey: result.customAPIKey || LOCAL_GROQ_KEY || '',
                 modelName: result.customModelName || defaultModel
             });
         });

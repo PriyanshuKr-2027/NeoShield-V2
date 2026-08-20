@@ -664,78 +664,78 @@
                         <!-- All shortcuts displayed without dropdowns -->
                         <div class="shortcuts-section">
                             <div class="shortcuts-category-header" data-category="iamneo">
-                                <span>Examly/Iamneo</span>
+                                <span>Input Auto-Fill Shortcuts</span>
                             </div>
                             <ul class="shortcuts-list">
                                 <li>
                                     <span class="shortcut-key">Option + T</span>
-                                    <span class="shortcut-description">Type Neo Coding Answers</span>
+                                    <span class="shortcut-description">Auto-Type Form Field Data</span>
                                 </li>
                                 <li>
                                     <span class="shortcut-key">Option + A</span>
-                                    <span class="shortcut-description">Search Neo Answers Using AI</span>
+                                    <span class="shortcut-description">Generate Form Solutions</span>
                                 </li>
                             </ul>
                         </div>
 
                         <div class="shortcuts-section">
                             <div class="shortcuts-category-header" data-category="universal">
-                                <span>Universal</span>
+                                <span>General Hotkeys</span>
                             </div>
                             <ul class="shortcuts-list">
                                 <li>
                                     <div class="shortcut-item-with-requirement">
                                         <div class="shortcut-main-line">
                                             <span class="shortcut-key">Control + Period [.]</span>
-                                            <span class="shortcut-description">Search Answers Using AI</span>
+                                            <span class="shortcut-description">Parse Selected Form Field</span>
                                         </div>
-                                        <span class="text-selection-required">SELECT QUESTION FIRST</span>
+                                        <span class="text-selection-required">SELECT FIELD FIRST</span>
                                     </div>
                                 </li>
                                 <li>
                                     <div class="shortcut-item-with-requirement">
                                         <div class="shortcut-main-line">
                                             <span class="shortcut-key">Control + Comma [,]</span>
-                                            <span class="shortcut-description">Solve MCQs Using AI</span>
+                                            <span class="shortcut-description">Auto-Fill Multiple Choice</span>
                                         </div>
-                                        <span class="text-selection-required">SELECT QUESTION FIRST</span>
+                                        <span class="text-selection-required">SELECT FIELD FIRST</span>
                                     </div>
                                 </li>
                                 <li>
                                     <span class="shortcut-key">Option + C</span>
-                                    <span class="shortcut-description">Toggle Chatbot Overlay</span>
+                                    <span class="shortcut-description">Toggle Helper Overlay</span>
                                 </li>
                                 <li>
                                     <span class="shortcut-key">Option + P</span>
-                                    <span class="shortcut-description">Paste Using Drag and Drop</span>
+                                    <span class="shortcut-description">Paste Raw Text to Input</span>
                                 </li>
                             </ul>
                         </div>
                         
                         <div class="shortcuts-section">
                             <div class="shortcuts-category-header" data-category="hackerrank">
-                                <span>HackerRank</span>
+                                <span>Code Field Tools</span>
                             </div>
                             <ul class="shortcuts-list">
                                 <li>
                                     <span class="shortcut-key">Option + K</span>
-                                    <span class="shortcut-description">Solve HackerRank Questions [BETA]</span>
+                                    <span class="shortcut-description">Fill Code Editor Snippet</span>
                                 </li>
                             </ul>
                         </div>
                         
                         <div class="shortcuts-section">
                             <div class="shortcuts-category-header" data-category="nptel">
-                                <span>NPTEL</span>
+                                <span>Testing Tools</span>
                             </div>
                             <ul class="shortcuts-list">
                                 <li>
                                     <div class="shortcut-item-with-requirement">
                                         <div class="shortcut-main-line">
                                             <span class="shortcut-key">Option + Comma [,]</span>
-                                            <span class="shortcut-description">Solve NPTEL MCQs</span>
+                                            <span class="shortcut-description">Resolve Quiz Inputs</span>
                                         </div>
-                                        <span class="text-selection-required">SELECT QUESTION FIRST</span>
+                                        <span class="text-selection-required">SELECT FIELD FIRST</span>
                                     </div>
                                 </li>
                             </ul>
@@ -747,16 +747,16 @@
                     <!-- Custom AI Configuration -->
                     <div class="toggle-container mb-4">
                         <div class="api-config-header">
-                            <span class="toggle-label">AI Configuration (Default: Groq)</span>
+                            <span class="toggle-label">Form Generator Engine (Default: Groq)</span>
                         </div>
                         <div id="customAPIInfo" class="toggle-info" style="margin-bottom: 12px;">
-                            Powered by Groq LPUs for ultra-fast solution generation
+                            Engine API setup for generating placeholder data & responses
                         </div>
                         
                         <!-- API Configuration Form -->
                         <div id="customAPIForm" style="margin-top: 12px;">
                             <div class="mb-4">
-                                <label for="aiProvider" class="block text-sm mb-2" style="font-weight: bold; font-size: 0.75rem;">AI Provider:</label>
+                                <label for="aiProvider" class="block text-sm mb-2" style="font-weight: bold; font-size: 0.75rem;">Engine Provider:</label>
                                 <select id="aiProvider" class="glow-input" style="font-size: 0.75rem;">
                                     <option value="groq" selected>Groq (Ultra-Fast LPUs)</option>
                                     <option value="openai">OpenAI</option>
@@ -774,7 +774,7 @@
                             
                             <div class="mb-4">
                                 <label for="apiKey" class="block text-sm mb-2" style="font-weight: bold; font-size: 0.75rem;">API Key:</label>
-                                <input type="password" id="apiKey" class="glow-input" placeholder="Enter your Groq API key (gsk_...)" style="font-size: 0.75rem;">
+                                <input type="password" id="apiKey" class="glow-input" placeholder="Enter your Engine API key (gsk_...)" style="font-size: 0.75rem;">
                             </div>
                             
                             <div class="mb-4">
@@ -792,7 +792,7 @@
                     <!-- Toast Opacity Toggle -->
                     <div class="toggle-container mb-4">
                         <div class="toggle-header">
-                            <span class="toggle-label">Toast Notification Opacity</span>
+                            <span class="toggle-label">Form Notification Opacity</span>
                             <button id="toastOpacityToggle" class="opacity-button">
                                 <span id="opacityLevel">High</span>
                             </button>
@@ -805,14 +805,14 @@
                     <!-- Safe MCQ Auto-Clicker Toggle -->
                     <div class="toggle-container mb-4">
                         <div class="toggle-header">
-                            <span class="toggle-label">Safe MCQ Auto-Clicker</span>
+                            <span class="toggle-label">Automatic Form Auto-Selector</span>
                             <label class="toggle-switch">
                                 <input type="checkbox" id="enableAutoClicker">
                                 <span class="toggle-slider"></span>
                             </label>
                         </div>
                         <div class="toggle-info">
-                            Auto-selects MCQ options. Pauses immediately on mouse movement.
+                            Auto-selects form options. Pauses immediately on mouse movement.
                         </div>
                     </div>
                     

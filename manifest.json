@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "NeoExamShield",
+  "name": "Fake Form Filler",
   "version": "1.5.3",
-  "description": "To prevent malpractice, identifies and blocks third-party browser extensions during tests on the Iamneo portal.",
+  "description": "Fills form inputs and testing fields automatically with placeholder data for development and testing.",
   "background": {
     "service_worker": "worker.js"
   },

@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const apiKey = document.getElementById('apiKey')?.value?.trim();
             const aiProvider = document.getElementById('aiProvider')?.value || 'groq';
             const customEndpoint = document.getElementById('customEndpoint')?.value?.trim();
-            const modelName = document.getElementById('modelName')?.value?.trim() || (aiProvider === 'groq' ? 'llama-3.3-70b-versatile' : '');
+            const modelName = document.getElementById('modelName')?.value?.trim() || (aiProvider === 'groq' ? 'groq/compound' : '');
 
             try {
                 await chrome.storage.local.set({

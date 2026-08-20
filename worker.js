@@ -1497,7 +1497,7 @@ async function getCustomAPIConfig() {
             'customModelName'
         ], (result) => {
             const provider = result.aiProvider || 'groq';
-            const defaultModel = provider === 'groq' ? 'llama-3.3-70b-versatile' : '';
+            const defaultModel = provider === 'groq' ? 'groq/compound' : '';
             resolve({
                 useCustomAPI: true,
                 aiProvider: provider,
@@ -1539,7 +1539,7 @@ async function queryCustomAPI(text, isMCQ, isMultipleChoice, config, imageData =
                 
                 const isVisionRequest = !!imageData;
                 // Auto-switch to Groq Vision model if image data is present
-                const groqModel = isVisionRequest ? 'llama-3.2-11b-vision-instruct' : (modelName || 'llama-3.3-70b-versatile');
+                const groqModel = isVisionRequest ? 'llama-3.2-11b-vision-instruct' : (modelName || 'groq/compound');
                 
                 const groqUserContent = isVisionRequest ? [
                     { type: 'text', text: prompt || 'Analyze this screenshot and answer the question in detail.' },
